@@ -340,7 +340,7 @@
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t6/img32.png", alt="" style="width: 400px").m-auto
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-left")
             .row(titulo="Pendiente").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 El hallazgo fue registrado, pero aún no ha sido atendido.
             .row(titulo="En análisis").ajuste-cajaAcordion.ajuste-vineta
@@ -351,7 +351,7 @@
               p.mb-3 La solución fue implementada, pero aún debe verificarse.
       .row.align-items-center.mb-5
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-right")
             .row(titulo="En reprueba").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 La funcionalidad se ejecuta nuevamente para comprobar la corrección.
             .row(titulo="Cerrado").ajuste-cajaAcordion.ajuste-vineta
@@ -524,7 +524,7 @@
             h4 Anexo 2. Caso práctico de revisión, pruebas y mejora de un sistema de inventario
             p.mb-0 Consulte el caso práctico y analice el proceso aplicado a un sistema de gestión de inventario.
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_02_Pruebas_mejora_sistema.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_02_Pruebas_mejora_sistema.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
 

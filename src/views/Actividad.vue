@@ -685,7 +685,7 @@ export default {
         },
         {
           id: 20,
-          texto: '',
+          texto: '¿Cuándo puede considerarse cerrada una incidencia?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [

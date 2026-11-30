@@ -116,7 +116,7 @@
               figure.d-none.d-xl-block
                 img(src="@/assets/curso/temas/t1/img16.png", alt="" style="width: 350px").m-auto
             .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-left")
                 .row(titulo="Revisión").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Corresponde al examen general de un producto, documento, componente o resultado para identificar su cumplimiento o posibles inconsistencias.
                 .row(titulo="Prueba").ajuste-cajaAcordion.ajuste-vineta
@@ -217,7 +217,7 @@
               figure.d-none.d-xl-block
                 img(src="@/assets/curso/temas/t1/img24.png", alt="" style="width: 400px").m-auto
             .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-left")
                 .row(titulo="Manejo de datos personales").ajuste-cajaAcordion.ajuste-vineta
                   ul.fa-ul.mb-3
                     li.mb-0
@@ -448,7 +448,7 @@
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img40.png", alt="" style="width: 350px").m-auto
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-left")
             .row(titulo="Crítico").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Afecta el funcionamiento esencial, la seguridad o la aceptación del sistema. Por ejemplo, el acceso de usuarios no autorizados.
             .row(titulo="Alto").ajuste-cajaAcordion.ajuste-vineta
@@ -556,7 +556,7 @@
             h4 Anexo 1. Instrumentos y evidencias para la revisión de calidad del #[i software]
             p.mb-0 Consulte el documento “#[b Anexo 1. Instrumentos y evidencias para la revisión de calidad del #[i software]]” y profundice en los instrumentos utilizados para registrar y documentar la calidad del #[i software].
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_01_Instrumentos_evidencias_software.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_01_Instrumentos_evidencias_software.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
 

@@ -100,7 +100,7 @@
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t3/img7.png", alt="" style="width: 350px").m-auto
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-left")
             .row(titulo="Identificación del plan").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Registra el nombre del proyecto, versión del documento, fecha y responsables. Esta información permite reconocer el plan utilizado y mantener control sobre sus actualizaciones.
             .row(titulo="Objetivo").ajuste-cajaAcordion.ajuste-vineta
@@ -111,7 +111,7 @@
               p.mb-3 Relaciona el plan con los requisitos funcionales y no funcionales que deben verificarse durante la ejecución de las pruebas.
       .row.align-items-center.mb-3
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-right")
             .row(titulo="Tipos de prueba").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Establece las pruebas que se aplicarán según el propósito de la revisión, como funcionales, unitarias o de aceptación.
             .row(titulo="Ambiente de prueba").ajuste-cajaAcordion.ajuste-vineta
@@ -128,7 +128,7 @@
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t3/img9.png", alt="" style="width: 350px").m-auto
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-left")
             .row(titulo="Criterios de aceptación").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Establecen las condiciones que deben cumplirse para determinar si el comportamiento obtenido corresponde con el resultado esperado.
             .row(titulo="Registro de hallazgos").ajuste-cajaAcordion.ajuste-vineta

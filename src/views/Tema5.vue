@@ -277,7 +277,7 @@
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t5/img19.png", alt="" style="width: 400px").m-auto
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-left")
             .row(titulo="Gravedad del defecto").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Permite establecer qué tan serio es el problema y si compromete funciones esenciales, seguridad, datos o aceptación del producto.
             .row(titulo="Funcionalidad afectada").ajuste-cajaAcordion.ajuste-vineta
@@ -290,7 +290,7 @@
               p.mb-3 Considera cuántas personas experimentan el problema y qué tan importante es su rol dentro del proceso.
       .row.align-items-center.mb-5
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-right")
             .row(titulo="Frecuencia del problema").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Valora si el defecto se presenta de forma ocasional, recurrente o permanente durante la operación.
             .row(titulo="Alternativa temporal").ajuste-cajaAcordion.ajuste-vineta
@@ -453,7 +453,7 @@
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t5/img25.png", alt="" style="width: 400px").m-auto
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-left")
             .row(titulo="Identificación del informe").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Incluye nombre del proyecto, fecha, versión y responsables.
             .row(titulo="Objetivo").ajuste-cajaAcordion.ajuste-vineta
@@ -468,7 +468,7 @@
               p.mb-3 Presenta los defectos, incidencias o no conformidades identificadas.
       .row.align-items-center.mb-5
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-right")
             .row(titulo="Clasificación de defectos").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Organiza los hallazgos según prioridad, tipo o impacto.
             .row(titulo="Requisitos afectados").ajuste-cajaAcordion.ajuste-vineta
@@ -500,7 +500,7 @@
           p.mb-0 Según los resultados consolidados, el informe puede establecer diferentes estados para el producto:
       .bg___color_1
         .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+          SlyderF(columnas="col-lg-6 col-xl-4" data-aos="zoom-in").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8

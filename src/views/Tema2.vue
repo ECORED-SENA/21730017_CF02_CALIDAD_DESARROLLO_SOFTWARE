@@ -111,7 +111,7 @@
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img10.png", alt="" style="width: 300px").m-auto
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-left")
             .row(titulo="Mantenibilidad").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Corresponde a la facilidad para corregir errores o incorporar mejoras sin generar efectos innecesarios sobre otras partes del sistema. Una estructura organizada facilita localizar los componentes que deben modificarse.
             .row(titulo="Flexibilidad").ajuste-cajaAcordion.ajuste-vineta
@@ -120,7 +120,7 @@
               p.mb-3 Se relaciona con la organización del sistema en partes con responsabilidades definidas. Esta separación ayuda a realizar cambios específicos sin afectar innecesariamente otros componentes.
       .row.align-items-center.mb-5
         .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="fade-right")
             .row(titulo="Testabilidad").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Corresponde a la facilidad para comprobar de manera independiente el funcionamiento de componentes o funcionalidades. Favorece la identificación de fallas y la validación de correcciones realizadas.
             .row(titulo="Claridad técnica").ajuste-cajaAcordion.ajuste-vineta
